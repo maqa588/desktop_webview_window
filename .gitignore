@@ -1,0 +1,68 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Windows build artifacts
+*.dll
+*.exe
+*.exp
+*.lib
+*.pdb
+*.ilk
+windows/libs/arm64/WebView2Loader.dll
+windows/libs/arm64/Webview2Loader.dll.lib
+
+# Linux build artifacts
+*.so
+*.o
+
+# macOS build artifacts
+*.dylib
+
+# Test coverage
+coverage/
+
+# Test server certificates
+*.pem
+
+# NuGet cache (downloaded during Windows ARM64 build)
+nuget_webview2/
